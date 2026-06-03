@@ -1,0 +1,15 @@
+# catkin build artifacts (should never be inside a package, but just in case)
+build/
+devel/
+install/
+logs/
+
+# editor / OS junk
+*~
+*.swp
+.vscode/
+.DS_Store
+
+# python
+__pycache__/
+*.pyc
